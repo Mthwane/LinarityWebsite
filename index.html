@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fathom — Digital Design & Development Agency</title>
+  <meta name="description" content="Fathom is a digital agency for brand, web design, and web development." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind (CDN build — swap for a compiled build step in production) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b2b30",
+            "ink-dark": "#071c20",
+            paper: "#faf9f6",
+            "paper-alt": "#f2f1ec",
+            slate: "#5b6664",
+            "slate-dark": "#14201f",
+            signal: "#3e6ea5",
+            mint: "#8fe3c7",
+            line: "#e4e4e0",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+            mono: ["IBM Plex Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="bg-paper text-slate-dark antialiased">
+
+  <div id="app"></div>
+
+  <script src="js/component-loader.js"></script>
+  <script src="js/api-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
