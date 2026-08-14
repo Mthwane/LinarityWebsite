@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Linearity</title>
+  <meta name="description" content="Marketing websites, web applications, e-commerce, and website redesigns — that's all we build." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b2b30", "ink-dark": "#071c20", paper: "#faf9f6", "paper-alt": "#f2f1ec",
+            slate: "#5b6664", "slate-dark": "#14201f", signal: "#3e6ea5", mint: "#8fe3c7",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"], sans: ["Inter", "sans-serif"], mono: ["IBM Plex Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="bg-paper text-slate-dark antialiased">
+
+  <!-- ============================== HEADER ============================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+      <a href="index.html" class="font-display font-semibold text-xl text-white tracking-tight">
+        Linearity<span class="text-mint">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="work.html" class="nav-link" data-nav="work">Work</a>
+        <div class="nav-dropdown">
+          <a href="services.html" class="nav-link inline-flex items-center gap-1" data-nav="services">
+            Services
+            <svg class="nav-dropdown__caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown__menu">
+            <a href="services.html#marketing-websites" class="nav-dropdown__item">Marketing &amp; Business Websites</a>
+            <a href="services.html#web-applications" class="nav-dropdown__item">Web Applications &amp; Portals</a>
+            <a href="services.html#ecommerce" class="nav-dropdown__item">E-Commerce Websites</a>
+            <a href="services.html#website-redesign" class="nav-dropdown__item">Website Redesign &amp; Optimization</a>
+          </div>
+        </div>
+        <a href="packages.html" class="nav-link" data-nav="packages">Packages</a>
+        <a href="about.html" class="nav-link" data-nav="about">About</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-5 py-2.5 text-sm rounded-sm">Request a quote</a>
+      </div>
+      <button id="nav-toggle" class="md:hidden text-white p-2 -mr-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav md:hidden border-t border-white/10 bg-ink-dark">
+      <nav class="flex flex-col px-6 py-4 gap-1" aria-label="Mobile">
+        <a href="work.html" class="nav-link py-3">Work</a>
+        <a href="services.html" class="nav-link py-3">Services</a>
+        <a href="packages.html" class="nav-link py-3">Packages</a>
+        <a href="about.html" class="nav-link py-3">About</a>
+        <a href="contact.html" class="nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-signal inline-flex items-center justify-center px-5 py-3 text-sm rounded-sm mt-3">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================== PAGE HERO ============================== -->
+  <section class="ink-gradient dot-grid pt-40 pb-20 md:pt-48 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-6 reveal">Services</p>
+      <h1 class="font-display text-white text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] max-w-3xl reveal">
+        What we build, end to end.
+      </h1>
+      <p class="text-white/65 text-lg max-w-xl mt-6 reveal">
+        Four ways we build websites and web applications — from first
+        wireframe to the day it goes live.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================== SERVICE DETAILS ============================== -->
+  <section class="bg-paper py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid sm:grid-cols-2 gap-8">
+
+        <article id="marketing-websites" class="service-product-card reveal scroll-mt-24">
+          <span class="service-product-card__badge">Most Popular</span>
+          <span class="service-product-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 4v0"/></svg>
+          </span>
+          <div>
+            <h2 class="font-display text-xl font-semibold text-slate-dark mb-3">Marketing &amp; Business Websites</h2>
+            <p class="text-slate leading-relaxed mb-5">
+              Fast, well-structured marketing sites that make the case for
+              your business before a visitor ever picks up the phone —
+              built to rank, load fast, and convert.
+            </p>
+            <ul class="included-list space-y-2 text-slate-dark text-sm">
+              <li>Custom design, not a reskinned template</li>
+              <li>Responsive, accessible builds across devices</li>
+              <li>On-page SEO structure from day one</li>
+              <li>Simple content updates after launch</li>
+            </ul>
+          </div>
+          <div class="service-product-card__footer">
+            <a href="packages.html" class="btn-dark inline-flex items-center px-6 py-3 text-sm rounded-sm">Get Started</a>
+          </div>
+        </article>
+
+        <article id="web-applications" class="service-product-card reveal scroll-mt-24">
+          <span class="service-product-card__badge">Custom Build</span>
+          <span class="service-product-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 14h6M9 17h3"/></svg>
+          </span>
+          <div>
+            <h2 class="font-display text-xl font-semibold text-slate-dark mb-3">Web Applications &amp; Portals</h2>
+            <p class="text-slate leading-relaxed mb-5">
+              Logged-in products, dashboards, and customer portals — the
+              part of your business that lives entirely in the browser,
+              built to hold up as your user base grows.
+            </p>
+            <ul class="included-list space-y-2 text-slate-dark text-sm">
+              <li>Custom dashboards and client portals</li>
+              <li>User accounts, roles, and permissions</li>
+              <li>Data-driven interfaces backed by a real database</li>
+              <li>Ongoing feature development after launch</li>
+            </ul>
+          </div>
+          <div class="service-product-card__footer">
+            <a href="packages.html" class="btn-dark inline-flex items-center px-6 py-3 text-sm rounded-sm">Get Started</a>
+          </div>
+        </article>
+
+        <article id="ecommerce" class="service-product-card reveal scroll-mt-24">
+          <span class="service-product-card__badge">Full Storefront</span>
+          <span class="service-product-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 4h2l2.4 12.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 8H6"/></svg>
+          </span>
+          <div>
+            <h2 class="font-display text-xl font-semibold text-slate-dark mb-3">E-Commerce Websites</h2>
+            <p class="text-slate leading-relaxed mb-5">
+              Storefronts built around how people actually shop — clear
+              product pages, a checkout that doesn't lose orders, and an
+              admin side your team can run without calling us.
+            </p>
+            <ul class="included-list space-y-2 text-slate-dark text-sm">
+              <li>Product catalogue and checkout flow</li>
+              <li>Payment gateway integration</li>
+              <li>Order and inventory management screens</li>
+              <li>Mobile-first, fast-loading product pages</li>
+            </ul>
+          </div>
+          <div class="service-product-card__footer">
+            <a href="packages.html" class="btn-dark inline-flex items-center px-6 py-3 text-sm rounded-sm">Get Started</a>
+          </div>
+        </article>
+
+        <article id="website-redesign" class="service-product-card reveal scroll-mt-24">
+          <span class="service-product-card__badge">Quick Turnaround</span>
+          <span class="service-product-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 1 3 6.7"/><path d="M3 21v-5h5"/></svg>
+          </span>
+          <div>
+            <h2 class="font-display text-xl font-semibold text-slate-dark mb-3">Website Redesign &amp; Optimization</h2>
+            <p class="text-slate leading-relaxed mb-5">
+              For sites that already exist but are slow, dated, or quietly
+              losing visitors — a rebuild that keeps what works and fixes
+              what doesn't.
+            </p>
+            <ul class="included-list space-y-2 text-slate-dark text-sm">
+              <li>Design and content audit against current best practice</li>
+              <li>Page-speed and Core Web Vitals optimization</li>
+              <li>Mobile responsiveness fixes</li>
+              <li>Clean migration from the old site, no lost content</li>
+            </ul>
+          </div>
+          <div class="service-product-card__footer">
+            <a href="packages.html" class="btn-dark inline-flex items-center px-6 py-3 text-sm rounded-sm">Get Started</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CTA BANNER ============================== -->
+  <section class="ink-gradient dot-grid py-24 md:py-28">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center reveal">
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-white leading-tight">
+        Not sure which service you need?
+      </h2>
+      <p class="text-white/65 text-lg mt-5 max-w-xl mx-auto">
+        Tell us what you're trying to build and we'll help you scope it.
+      </p>
+      <a href="contact.html" class="btn-signal inline-flex items-center px-7 py-4 text-sm rounded-sm mt-9">
+        Request a quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-ink border-t border-white/10 pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid md:grid-cols-5 gap-12 pb-16 border-b border-white/10">
+        <div class="md:col-span-2">
+          <a href="index.html" class="font-display font-semibold text-2xl text-white">Linearity<span class="text-mint">.</span></a>
+          <p class="text-white/55 mt-4 max-w-xs leading-relaxed">
+            A web design and development studio building marketing sites,
+            web applications, and online stores. Based in Durban, working
+            with clients everywhere.
+          </p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4v16H4zM4 4l4 4M11 10v10h4v-6a2 2 0 1 1 4 0v6h4V13a5 5 0 0 0-9-3"/></svg></a>
+            <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+            <a href="#" class="social-icon" aria-label="X / Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Studio</h3>
+          <ul class="space-y-3">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="work.html" class="footer-link">Work</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="services.html#marketing-websites" class="footer-link">Marketing Websites</a></li>
+            <li><a href="services.html#web-applications" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html#ecommerce" class="footer-link">E-Commerce</a></li>
+            <li><a href="services.html#website-redesign" class="footer-link">Website Redesign</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Newsletter</h3>
+          <p class="text-white/55 text-sm mb-4">Occasional notes on builds and process. No spam.</p>
+          <form action="#" method="post" class="flex gap-2">
+            <input type="email" name="Email" required placeholder="you@company.com" class="field-input flex-1 rounded-sm px-3 py-2.5 text-sm" />
+            <button type="submit" class="btn-dark px-4 py-2.5 text-sm rounded-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
+        <p class="text-white/40 text-sm">© <span id="current-year">2026</span> Linearity Studio. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Privacy</a>
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

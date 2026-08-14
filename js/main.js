@@ -1,15 +1,22 @@
 /* ==========================================================================
-   FATHOM — main.js
-   Pure UI behaviour: nav, scroll reveal, smooth interactions.
-   No API calls live here — see js/api-config.js for backend wiring.
+   LINEARITY — main.js
+   ---------------------------------------------------------------------
+   PRESENTATIONAL ONLY. No fetch calls, no form submission logic, no
+   backend wiring of any kind — that's intentionally left for the
+   ASP.NET side. Everything here is UI behaviour: nav, scroll reveal,
+   and header state.
+
+   Forms in this template (contact.html) are plain HTML <form> elements
+   with method="post" and name attributes that match the model fields
+   described in README.md — wire them up in your MVC controller.
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   initHeaderShrink();
   initScrollReveal();
+  initActiveNav();
   initYear();
-  initContactForm();
 });
 
 /* -------------------------------------------------------------------- */
@@ -34,7 +41,7 @@ function initMobileNav() {
 }
 
 /* -------------------------------------------------------------------- */
-/* Header: subtle background/shadow shift after scrolling past hero     */
+/* Header: subtle shadow after scrolling past the top                   */
 /* -------------------------------------------------------------------- */
 function initHeaderShrink() {
   const header = document.getElementById("site-header");
@@ -79,64 +86,22 @@ function initScrollReveal() {
 }
 
 /* -------------------------------------------------------------------- */
+/* Highlight the nav link matching the current page                     */
+/* -------------------------------------------------------------------- */
+function initActiveNav() {
+  const path = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav-link[href]").forEach((link) => {
+    const href = link.getAttribute("href");
+    if (href === path) {
+      link.classList.add("is-active");
+    }
+  });
+}
+
+/* -------------------------------------------------------------------- */
 /* Footer year                                                          */
 /* -------------------------------------------------------------------- */
 function initYear() {
   const el = document.getElementById("current-year");
   if (el) el.textContent = new Date().getFullYear();
-}
-
-/* -------------------------------------------------------------------- */
-/* Contact form — visual submit state only.                             */
-/* Actual POST happens in js/api-config.js -> submitContactForm()       */
-/* -------------------------------------------------------------------- */
-function initContactForm() {
-  const form = document.getElementById("contact-form");
-  if (!form) return;
-
-  const status = document.getElementById("form-status");
-  const submitBtn = document.getElementById("form-submit");
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    submitBtn.disabled = true;
-    const originalLabel = submitBtn.textContent;
-    submitBtn.textContent = "Sending…";
-    setStatus("", "");
-
-    const formData = new FormData(form);
-    const payload = Object.fromEntries(formData.entries());
-
-    try {
-      // submitContactForm() is defined in js/api-config.js.
-      // It currently resolves with a mock success so the template
-      // works standalone before the ASP.NET endpoint exists.
-      const result = await window.FathomAPI.submitContactForm(payload);
-
-      if (result && result.success) {
-        form.reset();
-        setStatus("Thanks — we'll be in touch within one business day.", "success");
-      } else {
-        setStatus(
-          (result && result.message) || "Something went wrong. Please try again.",
-          "error"
-        );
-      }
-    } catch (err) {
-      console.error(err);
-      setStatus("Something went wrong. Please try again.", "error");
-    } finally {
-      submitBtn.disabled = false;
-      submitBtn.textContent = originalLabel;
-    }
-  });
-
-  function setStatus(message, type) {
-    if (!status) return;
-    status.textContent = message;
-    status.classList.remove("is-visible", "text-mint", "text-red-400");
-    if (!message) return;
-    status.classList.add("is-visible", type === "error" ? "text-red-400" : "text-mint");
-  }
 }

@@ -363,6 +363,713 @@ textarea:focus-visible {
   display: block;
 }
 
+/* ==========================================================================
+   Homepage service overview cards (distinct from the detailed list used
+   on services.html — this is the compact 4-card teaser version)
+   ========================================================================== */
+.overview-card {
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.overview-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--signal);
+  box-shadow: 0 16px 32px -18px rgba(11, 43, 48, 0.25);
+}
+
+.overview-card__icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(62, 110, 165, 0.1);
+  color: var(--signal);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.overview-card:hover .overview-card__icon {
+  background: var(--ink);
+  color: var(--mint);
+}
+
+/* ==========================================================================
+   Process steps (real sequence: Discovery -> Architecture -> Build -> Deploy)
+   ========================================================================== */
+.process-step {
+  position: relative;
+}
+
+.process-step__num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--mint);
+  border: 1px solid var(--line-dark);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(143, 227, 199, 0.06);
+}
+
+.process-step__connector {
+  position: absolute;
+  top: 1.25rem;
+  left: 2.5rem;
+  right: -1.5rem;
+  height: 1px;
+  background: var(--line-dark);
+}
+
+@media (max-width: 767px) {
+  .process-step__connector {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Tech stack badges
+   ========================================================================== */
+.tech-badge {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--slate-dark);
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.tech-badge:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+  transform: translateY(-2px);
+}
+
+.tech-badge--dark {
+  color: rgba(255, 255, 255, 0.75);
+  border-color: var(--line-dark);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tech-badge--dark:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+/* ==========================================================================
+   Portfolio filter tabs (work.html)
+   ========================================================================== */
+.filter-tab {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--slate);
+  border: 1px solid var(--line);
+  background: transparent;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.filter-tab:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.filter-tab.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--mint);
+}
+
+.work-card[hidden] {
+  display: none;
+}
+
+/* ==========================================================================
+   Detailed service rows (services.html) — extends .service-card with room
+   for an included-list and tech badges
+   ========================================================================== */
+.service-detail {
+  border-top: 1px solid var(--line);
+}
+
+.service-detail:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.included-list li {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.included-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 6px;
+  height: 6px;
+  background: var(--signal);
+  border-radius: 999px;
+}
+
+/* ==========================================================================
+   Case study detail page (work-detail.html)
+   ========================================================================== */
+.detail-meta dt {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--slate);
+}
+
+.detail-meta dd {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--slate-dark);
+  margin-top: 0.25rem;
+}
+
+/* Active nav link (set by initActiveNav in main.js) */
+.nav-link.is-active {
+  color: #fff;
+}
+
+.nav-link.is-active::after {
+  width: 100%;
+  background: var(--mint);
+}
+
+/* ==========================================================================
+   Service spotlight cards — horizontal row, frosted glass panel over a
+   dark gradient, video placeholder block in the middle, description
+   pinned to the bottom. (Homepage "Core services" section.)
+   ========================================================================== */
+.service-spotlight {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.service-spotlight:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(143, 227, 199, 0.4);
+  transform: translateY(-4px);
+}
+
+.service-spotlight__media {
+  position: relative;
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  border-radius: 2px;
+  min-height: 168px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 10px
+  );
+  transition: border-color 0.3s ease;
+}
+
+.service-spotlight:hover .service-spotlight__media {
+  border-color: rgba(143, 227, 199, 0.3);
+}
+
+.service-spotlight__play {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.45);
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.service-spotlight:hover .service-spotlight__play {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+.service-spotlight__label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.32);
+}
+
+/* ==========================================================================
+   Recent work — horizontal auto-scrolling showcase (homepage).
+   Numbered paper cards flowing right-to-left, each with an abstract
+   "browser" mockup standing in for a real project screenshot.
+   ========================================================================== */
+.work-track-viewport {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.work-track {
+  display: flex;
+  gap: 1.5rem;
+  width: max-content;
+  animation: work-scroll 46s linear infinite;
+}
+
+.work-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes work-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.project-card {
+  flex-shrink: 0;
+  width: 340px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1.75rem;
+  box-shadow: 0 1px 2px rgba(11, 43, 48, 0.04);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 20px 34px -22px rgba(11, 43, 48, 0.28);
+  border-color: var(--signal);
+  transform: translateY(-3px);
+}
+
+.project-card__num {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--signal);
+  letter-spacing: 0.04em;
+}
+
+.project-card__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--slate-dark);
+  margin-top: 0.5rem;
+}
+
+.project-card__desc {
+  font-size: 0.85rem;
+  color: var(--slate);
+  margin-top: 0.35rem;
+  line-height: 1.4;
+}
+
+/* Abstract browser-chrome mockup standing in for a real screenshot */
+.project-card__browser {
+  margin-top: 1.5rem;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--paper-alt);
+}
+
+.project-card__browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0.5rem 0.65rem;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.project-card__browser-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.project-card__browser-bar-line {
+  flex: 1;
+  height: 5px;
+  margin-left: 6px;
+  border-radius: 999px;
+  background: var(--line);
+}
+
+.project-card__browser-body {
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.project-card__browser-block {
+  height: 34px;
+  border-radius: 3px;
+}
+
+.project-card__browser-line {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(11, 43, 48, 0.1);
+}
+
+/* ==========================================================================
+   Contact page — feature bullets (left column) + elevated form card (right)
+   ========================================================================== */
+.feature-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: rgba(143, 227, 199, 0.1);
+  border: 1px solid rgba(143, 227, 199, 0.25);
+  color: var(--mint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-dark);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* ==========================================================================
+   Services page — product cards (replaces the old numbered list-row
+   layout). Badge + icon + title + copy + Get Started button.
+   ========================================================================== */
+.service-product-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.service-product-card:hover {
+  border-color: var(--signal);
+  box-shadow: 0 20px 40px -26px rgba(11, 43, 48, 0.3);
+  transform: translateY(-3px);
+}
+
+.service-product-card__badge {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+  background: rgba(62, 110, 165, 0.1);
+  border: 1px solid rgba(62, 110, 165, 0.25);
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+
+.service-product-card__icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--mint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-product-card__footer {
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+/* ==========================================================================
+   Nav dropdown — hover-triggered, used on services.html for "Services"
+   ========================================================================== */
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-dropdown__menu {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  min-width: 240px;
+  background: var(--ink);
+  border: 1px solid var(--line-dark);
+  border-radius: 8px;
+  padding: 0.5rem;
+  box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  z-index: 60;
+}
+
+.nav-dropdown:hover .nav-dropdown__menu,
+.nav-dropdown:focus-within .nav-dropdown__menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.nav-dropdown__item {
+  display: block;
+  padding: 0.65rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.75);
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-dropdown__item:hover {
+  background: rgba(143, 227, 199, 0.08);
+  color: var(--mint);
+}
+
+.nav-dropdown__caret {
+  transition: transform 0.2s ease;
+  display: inline-block;
+}
+
+.nav-dropdown:hover .nav-dropdown__caret {
+  transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   Packages page — pricing cards
+   Starter = mint header band (popular/approachable)
+   Launch  = plain paper card (understated middle option)
+   Growth  = deep ink-gradient header band (premium/executive)
+   ========================================================================== */
+.price-card {
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 48px -26px rgba(11, 43, 48, 0.32);
+}
+
+.price-card--accent {
+  border: none;
+}
+
+.price-card__header {
+  padding: 2rem 2rem 1.75rem;
+}
+
+.price-card__header--mint {
+  background: linear-gradient(135deg, #8fe3c7, #6fd0b3);
+  color: var(--ink);
+}
+
+.price-card__header--plain {
+  background: var(--paper-alt);
+  color: var(--slate-dark);
+}
+
+.price-card__header--ink {
+  background: linear-gradient(135deg, var(--ink) 0%, var(--ink-dark) 70%, #051417 100%);
+  color: #fff;
+}
+
+.price-card__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.price-card__header--mint .price-card__badge {
+  background: rgba(11, 43, 48, 0.14);
+  color: var(--ink);
+}
+
+.price-card__header--ink .price-card__badge {
+  background: rgba(143, 227, 199, 0.14);
+  color: var(--mint);
+  border: 1px solid rgba(143, 227, 199, 0.3);
+}
+
+.price-card__tier {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.price-card__price {
+  font-family: var(--font-display);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 0.75rem;
+}
+
+.price-card__period {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: 0.35rem;
+}
+
+.price-card__body {
+  background: #fff;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.price-card__desc {
+  color: var(--slate);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.price-card__features {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 1.5rem;
+}
+
+.price-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--slate-dark);
+}
+
+.price-card__features li:last-child {
+  border-bottom: none;
+}
+
+.price-card__check {
+  flex-shrink: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.1rem;
+}
+
+.price-card__deposit {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 1rem;
+}
+
+.price-card__cta {
+  margin-top: auto;
+}
+
+/* ==========================================================================
+   Work page — full-scroll project showcase (replaces filter-tab grid)
+   ========================================================================== */
+.project-showcase {
+  border-bottom: 1px solid var(--line);
+}
+
+.project-showcase__media {
+  position: relative;
+  min-height: 420px;
+  background: var(--ink);
+  display: flex;
+  flex-direction: column;
+}
+
+.project-showcase__browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.9rem 1.1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.project-showcase__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.project-showcase__bar-line {
+  flex: 1;
+  height: 6px;
+  margin-left: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  max-width: 220px;
+}
+
+.project-showcase__body {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.project-showcase__block {
+  border-radius: 4px;
+  flex: 1;
+}
+
+.project-showcase__line {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

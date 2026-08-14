@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request received — Linearity</title>
+  <meta name="description" content="Your project request has been received." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b2b30", "ink-dark": "#071c20", paper: "#faf9f6", "paper-alt": "#f2f1ec",
+            slate: "#5b6664", "slate-dark": "#14201f", signal: "#3e6ea5", mint: "#8fe3c7",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"], sans: ["Inter", "sans-serif"], mono: ["IBM Plex Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="bg-paper text-slate-dark antialiased">
+
+  <!-- ============================== HEADER ============================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+      <a href="index.html" class="font-display font-semibold text-xl text-white tracking-tight">Linearity<span class="text-mint">.</span></a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="work.html" class="nav-link" data-nav="work">Work</a>
+        <a href="services.html" class="nav-link" data-nav="services">Services</a>
+        <a href="packages.html" class="nav-link" data-nav="packages">Packages</a>
+        <a href="about.html" class="nav-link" data-nav="about">About</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-5 py-2.5 text-sm rounded-sm">Request a quote</a>
+      </div>
+      <button id="nav-toggle" class="md:hidden text-white p-2 -mr-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav md:hidden border-t border-white/10 bg-ink-dark">
+      <nav class="flex flex-col px-6 py-4 gap-1" aria-label="Mobile">
+        <a href="work.html" class="nav-link py-3">Work</a>
+        <a href="services.html" class="nav-link py-3">Services</a>
+        <a href="packages.html" class="nav-link py-3">Packages</a>
+        <a href="about.html" class="nav-link py-3">About</a>
+        <a href="contact.html" class="nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-signal inline-flex items-center justify-center px-5 py-3 text-sm rounded-sm mt-3">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================== SUCCESS MESSAGE ============================== -->
+  <section class="ink-gradient dot-grid min-h-screen flex items-center pt-20">
+    <div class="max-w-2xl mx-auto px-6 lg:px-10 text-center py-24">
+      <span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-mint/10 border border-mint/30 mb-8 reveal">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8fe3c7" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+      </span>
+      <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-6 reveal">Request received</p>
+      <h1 class="font-display text-white text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight reveal">
+        Thanks — we've got your project details.
+      </h1>
+      <p class="text-white/65 text-lg mt-6 max-w-lg mx-auto reveal">
+        We reply to every request within one business day with next steps,
+        a rough timeline, and a budget range. No sales call required.
+      </p>
+      <a href="index.html" class="btn-outline inline-flex items-center px-7 py-3.5 text-sm rounded-sm mt-10 reveal">
+        Back to homepage
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-ink border-t border-white/10 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/10">
+        <p class="text-white/40 text-sm">© <span id="current-year">2026</span> Linearity Studio. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Privacy</a>
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

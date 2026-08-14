@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fathom — Digital Design & Development Agency</title>
-  <meta name="description" content="Fathom is a digital agency for brand, web design, and web development." />
+  <title>Linearity — Websites & Web Application Studio</title>
+  <meta name="description" content="Linearity builds marketing websites, web applications, and online stores. No APIs, no infrastructure work — websites and web apps only." />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -47,10 +46,564 @@
 
 <body class="bg-paper text-slate-dark antialiased">
 
-  <div id="app"></div>
+  <!-- ============================== HEADER ============================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+      <a href="index.html" class="font-display font-semibold text-xl text-white tracking-tight">
+        Linearity<span class="text-mint">.</span>
+      </a>
 
-  <script src="js/component-loader.js"></script>
-  <script src="js/api-config.js"></script>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="packages.html" class="nav-link">Packages</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden md:block">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-5 py-2.5 text-sm rounded-sm">
+          Request a quote
+        </a>
+      </div>
+
+      <button id="nav-toggle" class="md:hidden text-white p-2 -mr-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav md:hidden border-t border-white/10 bg-ink-dark">
+      <nav class="flex flex-col px-6 py-4 gap-1" aria-label="Mobile">
+        <a href="work.html" class="nav-link py-3">Work</a>
+        <a href="services.html" class="nav-link py-3">Services</a>
+        <a href="packages.html" class="nav-link py-3">Packages</a>
+        <a href="about.html" class="nav-link py-3">About</a>
+        <a href="contact.html" class="nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-signal inline-flex items-center justify-center px-5 py-3 text-sm rounded-sm mt-3">
+          Request a quote
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================== HERO ============================== -->
+  <section class="ink-gradient dot-grid relative pt-40 pb-28 md:pt-48 md:pb-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+      <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-6 reveal">
+        Website &amp; web application studio
+      </p>
+      <h1 class="font-display text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.05] max-w-4xl reveal">
+        Websites and web applications, built properly.
+      </h1>
+      <p class="text-white/65 text-lg md:text-xl max-w-xl mt-6 reveal">
+        Marketing sites, online stores, and custom web applications —
+        that's all we build. No APIs, no infrastructure work, no scope creep.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-10 reveal">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-6 py-3.5 text-sm rounded-sm">
+          Request a quote →
+        </a>
+        <a href="work.html" class="btn-outline inline-flex items-center px-6 py-3.5 text-sm rounded-sm">
+          Explore our work
+        </a>
+      </div>
+
+      <dl class="grid grid-cols-3 gap-6 mt-20 max-w-lg reveal">
+        <div>
+          <dt class="font-mono text-xs text-white/50 uppercase tracking-wider">Founded</dt>
+          <dd class="font-display text-2xl text-white mt-1">2016</dd>
+        </div>
+        <div>
+          <dt class="font-mono text-xs text-white/50 uppercase tracking-wider">Sites shipped</dt>
+          <dd class="font-display text-2xl text-white mt-1">80+</dd>
+        </div>
+        <div>
+          <dt class="font-mono text-xs text-white/50 uppercase tracking-wider">Avg. uptime</dt>
+          <dd class="font-display text-2xl text-white mt-1">99.9%</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ========================== CLIENT TRUST STRIP ========================= -->
+  <section class="bg-paper-alt border-b border-line py-8 overflow-hidden" aria-label="Clients">
+    <div class="logo-track">
+      <div class="flex items-center gap-16 shrink-0 px-8">
+        <span class="font-display text-xl text-slate/50">Northline</span>
+        <span class="font-display text-xl text-slate/50">Arden &amp; Co.</span>
+        <span class="font-display text-xl text-slate/50">Coalhouse</span>
+        <span class="font-display text-xl text-slate/50">Verge Robotics</span>
+        <span class="font-display text-xl text-slate/50">Milo Financial</span>
+        <span class="font-display text-xl text-slate/50">Perch</span>
+      </div>
+      <div class="flex items-center gap-16 shrink-0 px-8" aria-hidden="true">
+        <span class="font-display text-xl text-slate/50">Northline</span>
+        <span class="font-display text-xl text-slate/50">Arden &amp; Co.</span>
+        <span class="font-display text-xl text-slate/50">Coalhouse</span>
+        <span class="font-display text-xl text-slate/50">Verge Robotics</span>
+        <span class="font-display text-xl text-slate/50">Milo Financial</span>
+        <span class="font-display text-xl text-slate/50">Perch</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== CORE SERVICES OVERVIEW (4 CARDS) ======================
+       Video placeholders: swap the .service-spotlight__media block in each
+       card for a <video> or <iframe> embed once you have footage — the
+       dashed border + play icon are just a placeholder cue for now.
+  -->
+  <section class="ink-gradient dot-grid py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-2xl mb-16 reveal">
+        <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-4">What we build</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-white">
+          Four disciplines. One team, end to end.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <a href="services.html#marketing-websites" class="service-spotlight reveal rounded-sm p-6 flex flex-col gap-6">
+          <h3 class="font-display text-xl font-semibold text-white leading-snug">
+            Marketing &amp; Business Websites
+          </h3>
+          <div class="service-spotlight__media flex-1">
+            <div class="flex flex-col items-center gap-3">
+              <span class="service-spotlight__play">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="service-spotlight__label">Video coming soon</span>
+            </div>
+          </div>
+          <p class="text-white/60 text-sm leading-relaxed">
+            Fast, well-structured sites that make the case for your business.
+          </p>
+        </a>
+
+        <a href="services.html#web-applications" class="service-spotlight reveal rounded-sm p-6 flex flex-col gap-6">
+          <h3 class="font-display text-xl font-semibold text-white leading-snug">
+            Web Applications &amp; Portals
+          </h3>
+          <div class="service-spotlight__media flex-1">
+            <div class="flex flex-col items-center gap-3">
+              <span class="service-spotlight__play">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="service-spotlight__label">Video coming soon</span>
+            </div>
+          </div>
+          <p class="text-white/60 text-sm leading-relaxed">
+            Dashboards and client portals built to hold up as you grow.
+          </p>
+        </a>
+
+        <a href="services.html#ecommerce" class="service-spotlight reveal rounded-sm p-6 flex flex-col gap-6">
+          <h3 class="font-display text-xl font-semibold text-white leading-snug">
+            E-Commerce Websites
+          </h3>
+          <div class="service-spotlight__media flex-1">
+            <div class="flex flex-col items-center gap-3">
+              <span class="service-spotlight__play">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="service-spotlight__label">Video coming soon</span>
+            </div>
+          </div>
+          <p class="text-white/60 text-sm leading-relaxed">
+            Storefronts built around how people actually shop and check out.
+          </p>
+        </a>
+
+        <a href="services.html#website-redesign" class="service-spotlight reveal rounded-sm p-6 flex flex-col gap-6">
+          <h3 class="font-display text-xl font-semibold text-white leading-snug">
+            Website Redesign &amp; Optimization
+          </h3>
+          <div class="service-spotlight__media flex-1">
+            <div class="flex flex-col items-center gap-3">
+              <span class="service-spotlight__play">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span class="service-spotlight__label">Video coming soon</span>
+            </div>
+          </div>
+          <p class="text-white/60 text-sm leading-relaxed">
+            For sites that already exist but are slow, dated, or underperforming.
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== RECENT WORK ============================== -->
+  <section class="bg-paper-alt py-24 md:py-32 border-y border-line overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="flex flex-wrap items-end justify-between gap-6 mb-16 reveal">
+        <div class="max-w-xl">
+          <p class="font-mono text-signal text-xs tracking-[0.2em] uppercase mb-4">Recent work</p>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark">
+            Recent websites &amp; web apps
+          </h2>
+        </div>
+        <a href="work.html" class="nav-link text-slate-dark font-medium after:!bg-signal hidden sm:inline">
+          View all work →
+        </a>
+      </div>
+    </div>
+
+    <!--
+      Auto-scrolling showcase: pure CSS animation (see .work-track in
+      style.css), pauses on hover. The card set below is duplicated once
+      immediately after itself so the loop has no visible seam — keep
+      both copies identical if you edit the project list.
+      .project-card__browser is an abstract placeholder standing in for
+      a real screenshot; swap the colored blocks for an <img> once you
+      have one, per project.
+    -->
+    <div class="work-track-viewport">
+      <div class="work-track">
+
+        <!-- set A -->
+        <div class="project-card">
+          <span class="project-card__num">01</span>
+          <h3 class="project-card__title">Northline Freight</h3>
+          <p class="project-card__desc">Real-time dispatch web app for a regional freight fleet.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #1c4a52);"></div>
+              <div class="project-card__browser-line" style="width: 70%;"></div>
+              <div class="project-card__browser-line" style="width: 45%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-card__num">02</span>
+          <h3 class="project-card__title">Milo Financial</h3>
+          <p class="project-card__desc">Client reporting dashboard built as a single web application.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #3e6ea5, #0b2b30);"></div>
+              <div class="project-card__browser-line" style="width: 60%;"></div>
+              <div class="project-card__browser-line" style="width: 38%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-card__num">03</span>
+          <h3 class="project-card__title">Verge Robotics</h3>
+          <p class="project-card__desc">Product marketing site with an interactive spec explorer.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #1c4a52, #071c20);"></div>
+              <div class="project-card__browser-line" style="width: 75%;"></div>
+              <div class="project-card__browser-line" style="width: 50%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-card__num">04</span>
+          <h3 class="project-card__title">Coalhouse Retail</h3>
+          <p class="project-card__desc">Full e-commerce storefront, from catalogue to checkout.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #3e6ea5);"></div>
+              <div class="project-card__browser-line" style="width: 65%;"></div>
+              <div class="project-card__browser-line" style="width: 42%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-card__num">05</span>
+          <h3 class="project-card__title">Redline Manufacturing</h3>
+          <p class="project-card__desc">Corporate marketing site and capability showcase.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #14201f);"></div>
+              <div class="project-card__browser-line" style="width: 68%;"></div>
+              <div class="project-card__browser-line" style="width: 40%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-card__num">06</span>
+          <h3 class="project-card__title">Beacon Health</h3>
+          <p class="project-card__desc">Patient portal rebuilt from a decade-old legacy site.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #3e6ea5, #071c20);"></div>
+              <div class="project-card__browser-line" style="width: 72%;"></div>
+              <div class="project-card__browser-line" style="width: 48%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- set B (duplicate of set A — required for the seamless loop, keep in sync) -->
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">01</span>
+          <h3 class="project-card__title">Northline Freight</h3>
+          <p class="project-card__desc">Real-time dispatch web app for a regional freight fleet.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #1c4a52);"></div>
+              <div class="project-card__browser-line" style="width: 70%;"></div>
+              <div class="project-card__browser-line" style="width: 45%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">02</span>
+          <h3 class="project-card__title">Milo Financial</h3>
+          <p class="project-card__desc">Client reporting dashboard built as a single web application.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #3e6ea5, #0b2b30);"></div>
+              <div class="project-card__browser-line" style="width: 60%;"></div>
+              <div class="project-card__browser-line" style="width: 38%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">03</span>
+          <h3 class="project-card__title">Verge Robotics</h3>
+          <p class="project-card__desc">Product marketing site with an interactive spec explorer.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #1c4a52, #071c20);"></div>
+              <div class="project-card__browser-line" style="width: 75%;"></div>
+              <div class="project-card__browser-line" style="width: 50%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">04</span>
+          <h3 class="project-card__title">Coalhouse Retail</h3>
+          <p class="project-card__desc">Full e-commerce storefront, from catalogue to checkout.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #3e6ea5);"></div>
+              <div class="project-card__browser-line" style="width: 65%;"></div>
+              <div class="project-card__browser-line" style="width: 42%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">05</span>
+          <h3 class="project-card__title">Redline Manufacturing</h3>
+          <p class="project-card__desc">Corporate marketing site and capability showcase.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #0b2b30, #14201f);"></div>
+              <div class="project-card__browser-line" style="width: 68%;"></div>
+              <div class="project-card__browser-line" style="width: 40%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card" aria-hidden="true">
+          <span class="project-card__num">06</span>
+          <h3 class="project-card__title">Beacon Health</h3>
+          <p class="project-card__desc">Patient portal rebuilt from a decade-old legacy site.</p>
+          <div class="project-card__browser">
+            <div class="project-card__browser-bar">
+              <span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span><span class="project-card__browser-dot"></span>
+              <span class="project-card__browser-bar-line"></span>
+            </div>
+            <div class="project-card__browser-body">
+              <div class="project-card__browser-block" style="background: linear-gradient(135deg, #3e6ea5, #071c20);"></div>
+              <div class="project-card__browser-line" style="width: 72%;"></div>
+              <div class="project-card__browser-line" style="width: 48%;"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <a href="work.html" class="nav-link text-slate-dark font-medium mt-10 inline-block sm:hidden">
+        View all work →
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== OUR PROCESS ============================== -->
+  <section class="ink-gradient dot-grid py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-2xl mb-16 reveal">
+        <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-4">Our process</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-white">
+          The same four stages, every project.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+        <div class="process-step reveal">
+          <div class="process-step__connector hidden lg:block"></div>
+          <span class="process-step__num">01</span>
+          <h3 class="font-display text-lg font-semibold text-white mt-5 mb-2">Discovery &amp; Scope</h3>
+          <p class="text-white/60 text-sm leading-relaxed">We map the problem, users, and constraints before any design or code.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__connector hidden lg:block"></div>
+          <span class="process-step__num">02</span>
+          <h3 class="font-display text-lg font-semibold text-white mt-5 mb-2">Architecture &amp; Design</h3>
+          <p class="text-white/60 text-sm leading-relaxed">System architecture and interface design happen together, not in sequence.</p>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__connector hidden lg:block"></div>
+          <span class="process-step__num">03</span>
+          <h3 class="font-display text-lg font-semibold text-white mt-5 mb-2">Development &amp; Testing</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Two-week build cycles, each ending in a working release, not a deck.</p>
+        </div>
+        <div class="process-step reveal">
+          <span class="process-step__num">04</span>
+          <h3 class="font-display text-lg font-semibold text-white mt-5 mb-2">Deployment &amp; Maintenance</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Staged rollout, monitoring, and an ongoing maintenance plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FINAL CTA BANNER ============================== -->
+  <section class="ink-gradient dot-grid py-24 md:py-28 border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center reveal">
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-white leading-tight">
+        Ready to scope your project?
+      </h2>
+      <p class="text-white/65 text-lg mt-5 max-w-xl mx-auto">
+        Tell us what you're building and we'll come back with a realistic
+        timeline and budget range.
+      </p>
+      <a href="contact.html" class="btn-signal inline-flex items-center px-7 py-4 text-sm rounded-sm mt-9">
+        Request a quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-ink border-t border-line-dark pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid md:grid-cols-4 gap-12 pb-16 border-b border-white/10">
+        <div>
+          <a href="index.html" class="font-display font-semibold text-2xl text-white">
+            Linearity<span class="text-mint">.</span>
+          </a>
+          <p class="text-white/55 mt-4 max-w-xs leading-relaxed">
+            Marketing websites, web applications, and online stores for
+            companies that can't afford a fragile site.
+          </p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4v16H4zM4 4l4 4M11 10v10h4v-6a2 2 0 1 1 4 0v6h4V13a5 5 0 0 0-9-3"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X / Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Studio</h3>
+          <ul class="space-y-3">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="work.html" class="footer-link">Work</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="packages.html" class="footer-link">Packages</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="services.html#marketing-websites" class="footer-link">Marketing Websites</a></li>
+            <li><a href="services.html#web-applications" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html#ecommerce" class="footer-link">E-Commerce</a></li>
+            <li><a href="services.html#website-redesign" class="footer-link">Website Redesign</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Contact</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="mailto:hello@linearitystudio.com" class="footer-link">hello@linearitystudio.com</a></li>
+            <li class="text-white/55">Mon–Fri, 08:00–17:00 SAST</li>
+            <li class="text-white/55">Durban, South Africa</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
+        <p class="text-white/40 text-sm">
+          © <span id="current-year">2026</span> Linearity Studio. All rights reserved.
+        </p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Privacy</a>
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
   <script src="js/main.js"></script>
 </body>
 </html>

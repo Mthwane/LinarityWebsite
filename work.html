@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work — Linearity</title>
+  <meta name="description" content="Case studies: marketing sites, web applications, and online stores we've shipped." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b2b30", "ink-dark": "#071c20", paper: "#faf9f6", "paper-alt": "#f2f1ec",
+            slate: "#5b6664", "slate-dark": "#14201f", signal: "#3e6ea5", mint: "#8fe3c7",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"], sans: ["Inter", "sans-serif"], mono: ["IBM Plex Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="bg-paper text-slate-dark antialiased">
+
+  <!-- ============================== HEADER ============================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+      <a href="index.html" class="font-display font-semibold text-xl text-white tracking-tight">Linearity<span class="text-mint">.</span></a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="work.html" class="nav-link" data-nav="work">Work</a>
+        <a href="services.html" class="nav-link" data-nav="services">Services</a>
+        <a href="packages.html" class="nav-link" data-nav="packages">Packages</a>
+        <a href="about.html" class="nav-link" data-nav="about">About</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-5 py-2.5 text-sm rounded-sm">Request a quote</a>
+      </div>
+      <button id="nav-toggle" class="md:hidden text-white p-2 -mr-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav md:hidden border-t border-white/10 bg-ink-dark">
+      <nav class="flex flex-col px-6 py-4 gap-1" aria-label="Mobile">
+        <a href="work.html" class="nav-link py-3">Work</a>
+        <a href="services.html" class="nav-link py-3">Services</a>
+        <a href="packages.html" class="nav-link py-3">Packages</a>
+        <a href="about.html" class="nav-link py-3">About</a>
+        <a href="contact.html" class="nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-signal inline-flex items-center justify-center px-5 py-3 text-sm rounded-sm mt-3">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================== PAGE HERO ============================== -->
+  <section class="ink-gradient dot-grid pt-40 pb-20 md:pt-48 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <p class="font-mono text-mint text-xs tracking-[0.2em] uppercase mb-6 reveal">Our Work</p>
+      <h1 class="font-display text-white text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] max-w-3xl reveal">
+        Every detail considered.
+      </h1>
+      <p class="text-white/65 text-lg max-w-2xl mt-6 reveal">
+        From first-time local businesses to companies replacing a
+        decade-old site, every project gets the same level of care — the
+        kind of detail that shows up in load times, in how a form behaves
+        on mobile, in whether the checkout actually completes. Here's what
+        that attention to detail produces.
+      </p>
+    </div>
+  </section>
+
+  <!--
+    Full-scroll project showcase — replaces the old filter-tab grid.
+    One project per full-bleed section, alternating sides going down the
+    page. Each .project-showcase__media block is a styled browser-chrome
+    placeholder — swap the gradient block for a real screenshot (<img>)
+    once you have one, the surrounding markup doesn't need to change.
+  -->
+
+  <!-- 01 — Northline Freight (image left) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="project-showcase__media">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #0b2b30, #1c4a52); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 60%;"></div>
+          <div class="project-showcase__line" style="width: 40%;"></div>
+        </div>
+      </div>
+      <div class="bg-paper flex items-center px-8 py-16 md:px-16 md:py-24">
+        <div>
+          <span class="service-product-card__badge">Web App</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Northline Freight</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            Real-time dispatch web app for a regional freight fleet —
+            offline-first for drivers, live status updates for dispatch,
+            built to keep working when a truck loses signal.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 — Verge Robotics (image right) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="bg-paper-alt flex items-center px-8 py-16 md:px-16 md:py-24 lg:order-2">
+        <div>
+          <span class="service-product-card__badge">Marketing Site</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Verge Robotics</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            A product marketing site with an interactive spec explorer —
+            built to make a technical product easy to understand at a
+            glance, without dumbing it down.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+      <div class="project-showcase__media lg:order-1">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #1c4a52, #071c20); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 70%;"></div>
+          <div class="project-showcase__line" style="width: 45%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — Coalhouse Retail (image left) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="project-showcase__media">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #0b2b30, #3e6ea5); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 55%;"></div>
+          <div class="project-showcase__line" style="width: 38%;"></div>
+        </div>
+      </div>
+      <div class="bg-paper flex items-center px-8 py-16 md:px-16 md:py-24">
+        <div>
+          <span class="service-product-card__badge">E-Commerce</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Coalhouse Retail</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            A full e-commerce storefront, from catalogue to checkout —
+            clear product pages, a checkout that doesn't lose orders, and
+            an admin side their own team runs day to day.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — Beacon Health (image right) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="bg-paper-alt flex items-center px-8 py-16 md:px-16 md:py-24 lg:order-2">
+        <div>
+          <span class="service-product-card__badge">Redesign</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Beacon Health</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            A patient portal rebuilt from a decade-old legacy site —
+            same core functionality patients relied on, rebuilt to
+            actually load on a phone.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+      <div class="project-showcase__media lg:order-1">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #3e6ea5, #071c20); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 65%;"></div>
+          <div class="project-showcase__line" style="width: 42%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — Milo Financial (image left) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="project-showcase__media">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #3e6ea5, #0b2b30); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 58%;"></div>
+          <div class="project-showcase__line" style="width: 36%;"></div>
+        </div>
+      </div>
+      <div class="bg-paper flex items-center px-8 py-16 md:px-16 md:py-24">
+        <div>
+          <span class="service-product-card__badge">Web App</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Milo Financial</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            A client reporting dashboard built as a single web
+            application — real-time numbers their clients actually check,
+            instead of a PDF emailed once a month.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 — Redline Manufacturing (image right) -->
+  <section class="project-showcase reveal">
+    <div class="grid lg:grid-cols-2">
+      <div class="bg-paper-alt flex items-center px-8 py-16 md:px-16 md:py-24 lg:order-2">
+        <div>
+          <span class="service-product-card__badge">Marketing Site</span>
+          <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mt-5 mb-4">Redline Manufacturing</h2>
+          <p class="text-slate leading-relaxed max-w-md mb-8">
+            A corporate marketing site and capability showcase — built to
+            do the job a printed brochure used to do, for a company that
+            hadn't touched its website in years.
+          </p>
+          <a href="work-detail.html" class="btn-dark inline-flex items-center gap-2 px-6 py-3 text-sm rounded-sm">
+            Visit case study →
+          </a>
+        </div>
+      </div>
+      <div class="project-showcase__media lg:order-1">
+        <div class="project-showcase__browser-bar">
+          <span class="project-showcase__dot"></span><span class="project-showcase__dot"></span><span class="project-showcase__dot"></span>
+          <span class="project-showcase__bar-line"></span>
+        </div>
+        <div class="project-showcase__body">
+          <div class="project-showcase__block" style="background: linear-gradient(135deg, #0b2b30, #14201f); flex: 2;"></div>
+          <div class="project-showcase__line" style="width: 62%;"></div>
+          <div class="project-showcase__line" style="width: 40%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CTA BANNER ============================== -->
+  <section class="ink-gradient dot-grid py-24 md:py-28">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center reveal">
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-white leading-tight">
+        Want to be the next case study?
+      </h2>
+      <a href="contact.html" class="btn-signal inline-flex items-center px-7 py-4 text-sm rounded-sm mt-9">
+        Request a quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-ink border-t border-white/10 pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid md:grid-cols-5 gap-12 pb-16 border-b border-white/10">
+        <div class="md:col-span-2">
+          <a href="index.html" class="font-display font-semibold text-2xl text-white">Linearity<span class="text-mint">.</span></a>
+          <p class="text-white/55 mt-4 max-w-xs leading-relaxed">
+            A web design and development studio building marketing sites,
+            web applications, and online stores. Based in Durban, working
+            with clients everywhere.
+          </p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4v16H4zM4 4l4 4M11 10v10h4v-6a2 2 0 1 1 4 0v6h4V13a5 5 0 0 0-9-3"/></svg></a>
+            <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+            <a href="#" class="social-icon" aria-label="X / Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Studio</h3>
+          <ul class="space-y-3">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="work.html" class="footer-link">Work</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="packages.html" class="footer-link">Packages</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="services.html#marketing-websites" class="footer-link">Marketing Websites</a></li>
+            <li><a href="services.html#web-applications" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html#ecommerce" class="footer-link">E-Commerce</a></li>
+            <li><a href="services.html#website-redesign" class="footer-link">Website Redesign</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Newsletter</h3>
+          <p class="text-white/55 text-sm mb-4">Occasional notes on builds and process. No spam.</p>
+          <form action="#" method="post" class="flex gap-2">
+            <input type="email" name="Email" required placeholder="you@company.com" class="field-input flex-1 rounded-sm px-3 py-2.5 text-sm" />
+            <button type="submit" class="btn-dark px-4 py-2.5 text-sm rounded-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
+        <p class="text-white/40 text-sm">© <span id="current-year">2026</span> Linearity Studio. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Privacy</a>
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

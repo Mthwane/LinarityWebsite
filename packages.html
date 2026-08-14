@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Packages & Pricing — Linearity</title>
+  <meta name="description" content="Transparent website design packages. Starter, Launch, and Growth — choose the plan that fits your business, or get a custom quote." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b2b30", "ink-dark": "#071c20", paper: "#faf9f6", "paper-alt": "#f2f1ec",
+            slate: "#5b6664", "slate-dark": "#14201f", signal: "#3e6ea5", mint: "#8fe3c7", line: "#e4e4e0",
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"], sans: ["Inter", "sans-serif"], mono: ["IBM Plex Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+</head>
+
+<body class="bg-paper text-slate-dark antialiased">
+
+  <!-- ============================== HEADER ============================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex items-center justify-between h-20">
+      <a href="index.html" class="font-display font-semibold text-xl text-white tracking-tight">
+        Linearity<span class="text-mint">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="work.html" class="nav-link" data-nav="work">Work</a>
+        <a href="services.html" class="nav-link" data-nav="services">Services</a>
+        <a href="packages.html" class="nav-link" data-nav="packages">Packages</a>
+        <a href="about.html" class="nav-link" data-nav="about">About</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="btn-signal inline-flex items-center px-5 py-2.5 text-sm rounded-sm">Request a quote</a>
+      </div>
+      <button id="nav-toggle" class="md:hidden text-white p-2 -mr-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav md:hidden border-t border-white/10 bg-ink-dark">
+      <nav class="flex flex-col px-6 py-4 gap-1" aria-label="Mobile">
+        <a href="work.html" class="nav-link py-3">Work</a>
+        <a href="services.html" class="nav-link py-3">Services</a>
+        <a href="packages.html" class="nav-link py-3">Packages</a>
+        <a href="about.html" class="nav-link py-3">About</a>
+        <a href="contact.html" class="nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-signal inline-flex items-center justify-center px-5 py-3 text-sm rounded-sm mt-3">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================== PAGE HERO ============================== -->
+  <section class="ink-gradient dot-grid pt-40 pb-20 md:pt-48 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <p class="font-mono text-white/45 text-xs tracking-[0.15em] uppercase mb-6 reveal">
+        <a href="index.html" class="hover:text-mint transition-colors">Home</a> / <span class="text-mint">Packages</span>
+      </p>
+      <h1 class="font-display text-white text-4xl sm:text-5xl md:text-6xl font-semibold leading-[1.05] max-w-3xl reveal">
+        Packages &amp; Pricing
+      </h1>
+      <p class="text-white/65 text-lg max-w-xl mt-6 reveal">
+        Transparent pricing, no surprises. Choose the package that fits
+        your business, or get a custom quote tailored to your exact needs.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================== PRICING ============================== -->
+  <section class="bg-paper py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="font-mono text-signal text-xs tracking-[0.2em] uppercase mb-4">Our Plans</p>
+        <h2 class="font-display text-3xl md:text-4xl font-semibold text-slate-dark mb-4">
+          Find the right plan for your business
+        </h2>
+        <p class="text-slate leading-relaxed">
+          Every package includes hosting setup, domain configuration, and
+          a working contact form — ready to launch.
+        </p>
+      </div>
+
+      <!--
+        Feature checklists below are drafted starting points based on
+        typical agency packages — swap in your real feature list per tier
+        whenever you're ready. Deposit percentages are placeholders too.
+      -->
+      <div class="grid md:grid-cols-3 gap-6 items-start">
+
+        <!-- STARTER — most popular, mint accent -->
+        <div class="price-card price-card--accent reveal">
+          <div class="price-card__header price-card__header--mint">
+            <span class="price-card__badge">Most Popular</span>
+            <div class="price-card__tier">Starter</div>
+            <div class="price-card__price">R2,500</div>
+            <div class="price-card__period">Once off</div>
+          </div>
+          <div class="price-card__body">
+            <p class="price-card__desc">
+              A clean, professional single-page site for sole traders and
+              new businesses that need a credible presence fast.
+            </p>
+            <ul class="price-card__features">
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Up to 3 pages</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>1 email address account</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Hosting &amp; domain setup</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Mobile-responsive design</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Contact form</li>
+            </ul>
+            <p class="price-card__deposit">100% deposit upfront</p>
+            <div class="price-card__cta">
+              <a href="contact.html" class="btn-signal w-full inline-flex items-center justify-center px-6 py-3.5 text-sm rounded-sm">Get Started</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- LAUNCH — plain, understated middle option -->
+        <div class="price-card reveal">
+          <div class="price-card__header price-card__header--plain">
+            <div class="price-card__tier">Launch</div>
+            <div class="price-card__price text-slate-dark">R5,000</div>
+            <div class="price-card__period">Once off</div>
+          </div>
+          <div class="price-card__body">
+            <p class="price-card__desc">
+              A professional multi-page website for growing businesses
+              ready to establish a stronger online presence.
+            </p>
+            <ul class="price-card__features">
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Up to 8 pages</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>4 email address accounts</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Hosting &amp; domain setup</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Basic on-page SEO structure</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Unlimited gallery images</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Contact form</li>
+            </ul>
+            <p class="price-card__deposit">60% deposit upfront</p>
+            <div class="price-card__cta">
+              <a href="contact.html" class="btn-dark w-full inline-flex items-center justify-center px-6 py-3.5 text-sm rounded-sm">Get Started</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- GROWTH — executive, ink-gradient accent -->
+        <div class="price-card price-card--accent reveal">
+          <div class="price-card__header price-card__header--ink">
+            <span class="price-card__badge">Executive</span>
+            <div class="price-card__tier">Growth</div>
+            <div class="price-card__price">R10,000</div>
+            <div class="price-card__period text-white/60">Once off</div>
+          </div>
+          <div class="price-card__body">
+            <p class="price-card__desc">
+              Our complete package — everything in Launch plus e-commerce,
+              custom features, and priority support.
+            </p>
+            <ul class="price-card__features">
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Unlimited pages &amp; online shop</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Unlimited email addresses</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Hosting &amp; domain setup</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Full SEO structure &amp; optimization</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Payment gateway integration</li>
+              <li><span class="price-card__check"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></span>Priority support after launch</li>
+            </ul>
+            <p class="price-card__deposit">50% deposit upfront</p>
+            <div class="price-card__cta">
+              <a href="contact.html" class="btn-signal w-full inline-flex items-center justify-center px-6 py-3.5 text-sm rounded-sm">Get Started</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CUSTOM QUOTE CTA ============================== -->
+  <section class="ink-gradient dot-grid py-24 md:py-28 border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-6 lg:px-10 text-center reveal">
+      <h2 class="font-display text-3xl md:text-5xl font-semibold text-white leading-tight">
+        Need something custom?
+      </h2>
+      <p class="text-white/65 text-lg mt-5 max-w-xl mx-auto">
+        If none of these packages quite fit, tell us what you're building
+        and we'll put together a quote tailored to your project.
+      </p>
+      <a href="contact.html" class="btn-signal inline-flex items-center px-7 py-4 text-sm rounded-sm mt-9">
+        Get a custom quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-ink border-t border-white/10 pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="grid md:grid-cols-5 gap-12 pb-16 border-b border-white/10">
+        <div class="md:col-span-2">
+          <a href="index.html" class="font-display font-semibold text-2xl text-white">Linearity<span class="text-mint">.</span></a>
+          <p class="text-white/55 mt-4 max-w-xs leading-relaxed">
+            A web design and development studio building marketing sites,
+            web applications, and online stores. Based in Durban, working
+            with clients everywhere.
+          </p>
+          <div class="flex gap-3 mt-6">
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4v16H4zM4 4l4 4M11 10v10h4v-6a2 2 0 1 1 4 0v6h4V13a5 5 0 0 0-9-3"/></svg></a>
+            <a href="#" class="social-icon" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+            <a href="#" class="social-icon" aria-label="X / Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Studio</h3>
+          <ul class="space-y-3">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="work.html" class="footer-link">Work</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="packages.html" class="footer-link">Packages</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Services</h3>
+          <ul class="space-y-3">
+            <li><a href="services.html#marketing-websites" class="footer-link">Marketing Websites</a></li>
+            <li><a href="services.html#web-applications" class="footer-link">Web Applications</a></li>
+            <li><a href="services.html#ecommerce" class="footer-link">E-Commerce</a></li>
+            <li><a href="services.html#website-redesign" class="footer-link">Website Redesign</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Newsletter</h3>
+          <p class="text-white/55 text-sm mb-4">Occasional notes on builds and process. No spam.</p>
+          <form action="#" method="post" class="flex gap-2">
+            <input type="email" name="Email" required placeholder="you@company.com" class="field-input flex-1 rounded-sm px-3 py-2.5 text-sm" />
+            <button type="submit" class="btn-dark px-4 py-2.5 text-sm rounded-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8">
+        <p class="text-white/40 text-sm">© <span id="current-year">2026</span> Linearity Studio. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Privacy</a>
+          <a href="#" class="text-white/40 text-sm hover:text-mint transition-colors">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
