@@ -172,7 +172,7 @@
           </div>
           <div class="price-card__body">
             <p class="price-card__desc">
-              Our complete package — everything in Launch plus e-commerce,
+              Our complete package everything in Launch plus e-commerce,
               custom features, and priority support.
             </p>
             <ul class="price-card__features">
@@ -249,7 +249,15 @@
         <div>
           <h3 class="font-mono text-xs text-white/50 uppercase tracking-wider mb-5">Newsletter</h3>
           <p class="text-white/55 text-sm mb-4">Occasional notes on builds and process. No spam.</p>
-          <form action="#" method="post" class="flex gap-2">
+            <form
+            name="newsletter"
+            method="post"
+            data-netlify="true"
+            netlify-honeypot="nl-bot-field"
+            class="flex gap-2"
+          >
+            <input type="hidden" name="form-name" value="newsletter" />
+            <input type="text" name="nl-bot-field" class="visually-hidden" tabindex="-1" autocomplete="off" />
             <input type="email" name="Email" required placeholder="you@company.com" class="field-input flex-1 rounded-sm px-3 py-2.5 text-sm" />
             <button type="submit" class="btn-dark px-4 py-2.5 text-sm rounded-sm">Join</button>
           </form>
